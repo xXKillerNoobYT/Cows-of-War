@@ -1,0 +1,23 @@
+newmtl Marigold
+Kd 0.95 0.54 0.028
+Ks 0.18 0.14 0.08
+Ns 42
+illum 2
+
+newmtl SunlitLip
+Kd 1.0 0.70 0.052
+Ks 0.26 0.22 0.13
+Ns 54
+illum 2
+
+newmtl DragWear
+Kd 0.94 0.91 0.80
+Ks 0.06 0.06 0.05
+Ns 9
+illum 2
+
+newmtl OchreFoot
+Kd 0.61 0.29 0.012
+Ks 0.09 0.07 0.04
+Ns 18
+illum 2

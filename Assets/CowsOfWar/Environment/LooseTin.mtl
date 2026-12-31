@@ -1,0 +1,23 @@
+newmtl Galvanized
+Kd .48 .53 .54
+Ks .36 .38 .40
+Ns 53
+illum 2
+
+newmtl Oxidized
+Kd .36 .39 .37
+Ks .20 .20 .19
+Ns 25
+illum 2
+
+newmtl Rust
+Kd .41 .16 .058
+Ks .05 .04 .03
+Ns 8
+illum 2
+
+newmtl Iron
+Kd .16 .15 .13
+Ks .35 .33 .31
+Ns 62
+illum 2
