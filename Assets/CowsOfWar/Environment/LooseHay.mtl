@@ -1,0 +1,23 @@
+newmtl CuredGrass
+Kd .61 .405 .138
+Ks .025 .023 .014
+Ns 6
+illum 2
+
+newmtl Meadow
+Kd .468 .345 .105
+Ks .016 .015 .009
+Ns 6
+illum 2
+
+newmtl SunStraw
+Kd .83 .636 .267
+Ks .058 .049 .031
+Ns 8
+illum 2
+
+newmtl Seed
+Kd .756 .491 .154
+Ks .052 .038 .017
+Ns 6
+illum 2

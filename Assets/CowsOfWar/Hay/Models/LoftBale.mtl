@@ -1,0 +1,29 @@
+newmtl Cured
+Kd 0.76 0.48 0.145
+Ks 0.036 0.029 0.014
+Ns 9
+illum 2
+
+newmtl Sun
+Kd 0.945 0.715 0.293
+Ks 0.041 0.039 0.022
+Ns 12
+illum 2
+
+newmtl Shade
+Kd 0.495 0.284 0.083
+Ks 0.022 0.018 0.010
+Ns 8
+illum 2
+
+newmtl Twine
+Kd 0.247 0.124 0.052
+Ks 0.070 0.046 0.028
+Ns 18
+illum 2
+
+newmtl Seed
+Kd 0.855 0.591 0.188
+Ks 0.032 0.026 0.013
+Ns 10
+illum 2
